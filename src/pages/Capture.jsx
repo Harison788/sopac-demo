@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import Donnee from './donnee';
+import Donnee from './Donnee';
 import img8 from '../assets/images 12.jpg';
 
 const API = import.meta.env.VITE_API_URL || 'http://localhost:5000/api';
